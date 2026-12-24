@@ -24,6 +24,7 @@ import {
   IconMoon,
   IconPhone,
   IconPlus,
+  IconSearch,
   IconSpark,
   IconSun,
   IconTrend,
@@ -1152,11 +1153,13 @@ export default function Site() {
         <button
           type="button"
           onClick={() => setMenuOpen(true)}
-          aria-label="Open command menu (Cmd+K)"
-          className="glass-surface inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 text-[12px] font-medium shadow-lg shadow-black/20 transition hover:scale-[1.03]"
+          aria-label="Open all sections and quick search (Ctrl+K / Cmd+K)"
+          title="All sections & quick search (Ctrl+K / Cmd+K)"
+          className="glass-surface inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-2 text-[12px] font-medium shadow-lg shadow-black/20 transition hover:scale-[1.03] hover:text-[var(--ink)]"
           style={{ color: "var(--muted)" }}
         >
-          <span>⌘ K</span>
+          <IconSearch />
+          <span>All sections</span>
         </button>
       </div>
 
