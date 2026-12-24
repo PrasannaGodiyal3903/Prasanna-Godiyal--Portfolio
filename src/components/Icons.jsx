@@ -161,19 +161,42 @@ export function IconCheck({ className = "" }) {
 }
 
 export function OrgBadge({ type }) {
+  const imageBadges = {
+    jiit: { src: "/logos/jiit.png", alt: "JIIT", bg: "#ffffff", fit: "object-contain p-[1px]" },
+    vbps: { src: "/logos/vbps.png", alt: "Vikas Bharati Public School", bg: "#dbeafe", fit: "object-cover" },
+    school: { src: "/logos/vbps.png", alt: "Vikas Bharati Public School", bg: "#dbeafe", fit: "object-cover" },
+    hackerrank: { src: "/logos/hackerrank.png", alt: "HackerRank", bg: "#14181e", fit: "object-contain p-[2px]" },
+    udemy: { src: "/logos/udemy.png", alt: "Udemy", bg: "#ffffff", fit: "object-contain p-[1px]" },
+  };
+
+  if (imageBadges[type]) {
+    const img = imageBadges[type];
+    return (
+      <span
+        className="inline-flex h-[22px] w-[22px] shrink-0 items-center justify-center overflow-hidden rounded-[6px] border shadow-sm"
+        style={{ background: img.bg, borderColor: "var(--border)" }}
+      >
+        <img
+          src={img.src}
+          alt={img.alt}
+          className={`h-full w-full ${img.fit}`}
+          loading="lazy"
+        />
+      </span>
+    );
+  }
+
   const styles = {
     tp: { bg: "linear-gradient(135deg, #2563eb, #1d4ed8)", text: "TP", color: "#fff" },
     bpmn: { bg: "linear-gradient(135deg, #0ea5e9, #0369a1)", text: "b", color: "#fff" },
-    jiit: { bg: "linear-gradient(135deg, #1e3a8a, #172554)", text: "J", color: "#facc15" },
-    school: { bg: "linear-gradient(135deg, #3f3f46, #27272a)", text: "VB", color: "#fafafa" },
     code: { bg: "linear-gradient(135deg, #f59e0b, #d97706)", text: "</>", color: "#18181b" },
     cert: { bg: "linear-gradient(135deg, #10b981, #047857)", text: "✓", color: "#fff" },
   };
-  const cfg = styles[type] || styles.school;
+  const cfg = styles[type] || styles.cert;
 
   return (
     <span
-      className="inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-[5px] text-[8.5px] font-bold leading-none shadow-sm"
+      className="inline-flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-[6px] text-[9px] font-bold leading-none shadow-sm"
       style={{ background: cfg.bg, color: cfg.color, fontFamily: "var(--font-display)" }}
       aria-hidden="true"
     >
