@@ -1,24 +1,38 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- SEO Meta -->
-    <meta name="description" content="Prasanna Godiyal — Full-Stack Developer. Explore my projects, skills, and experience in web development, real-time systems, and machine learning." />
-    <meta property="og:title" content="Prasanna Godiyal — Full-Stack Developer" />
-    <meta property="og:description" content="Full-Stack Developer building scalable web applications with modern stacks — from real-time systems to ML-powered platforms." />
+    <meta name="theme-color" content="#18181b" />
+    <meta
+      name="description"
+      content="Prasanna Godiyal — computer science undergraduate building AI tooling, backend APIs, and full-stack software."
+    />
+    <meta property="og:title" content="Prasanna Godiyal" />
+    <meta
+      property="og:description"
+      content="Computer science undergraduate building backend services, AI tools, and full-stack software."
+    />
     <meta property="og:type" content="website" />
     <meta name="author" content="Prasanna Godiyal" />
-    <meta name="keywords" content="Prasanna Godiyal, Full-Stack Developer, React, Node.js, MERN Stack, Portfolio, Software Engineer" />
-
-    <!-- Fonts: Instrument Sans + Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
-
-    <title>Prasanna Godiyal — Full-Stack Developer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Prasanna Godiyal</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("pg-theme");
+          if (saved === "light" || saved === "dark" || saved === "sunny" || saved === "night") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
