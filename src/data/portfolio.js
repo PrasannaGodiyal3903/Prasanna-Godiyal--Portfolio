@@ -20,7 +20,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/prasanna-godiyal",
   leetcode: "https://leetcode.com/prasannagodiyal",
   portfolioUrl: "https://prasanna-godiyal-portfolio.vercel.app/",
-  resumePath: "https://drive.google.com/file/d/1ERTEOf0caFkR9VKhBdlYnW8yw1gSLcDH/view?usp=sharing",
+  resumePath: "https://drive.google.com/file/d/15RbQJ26F2TMadotKXlPyirDc54Wp3s5f/view?usp=sharing",
 };
 
 export const work = [
